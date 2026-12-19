@@ -1,0 +1,15 @@
+{
+  "name": "deck-and-board-relay",
+  "version": "1.0.0",
+  "description": "Stateless WebSocket room relay for Deck & Board online multiplayer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
